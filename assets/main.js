@@ -1,5 +1,5 @@
 /* ============================================================
-   FIIJA 2026 — Script partagé
+   FIIJA 2027 — Script partagé
    - Injection de l'en-tête (navigation) et du pied de page
    - Menu mobile, barre de progression, apparitions, compteurs
    - Onglets du programme, rotation des statistiques
@@ -14,7 +14,7 @@
         { href: 'index.html',     label: 'Accueil',      key: 'accueil' },
         { href: 'apec.html',      label: 'À Propos',     key: 'apec' },
         { href: 'piliers.html',   label: 'Les Piliers',  key: 'piliers' },
-        { href: 'edition.html',   label: 'Édition 2026', key: 'edition' },
+        { href: 'edition.html',   label: 'Édition 2027', key: 'edition' },
         { href: 'programme.html', label: 'Programme',    key: 'programme' },
         { href: 'contact.html',   label: 'Contact',      key: 'contact' },
     ];
